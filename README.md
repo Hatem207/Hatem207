@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there I'm Hatem El-Hadary
 
-<!--
-**Hatem207/Hatem207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst
+I am passionate about transforming raw data into meaningful insights through data analysis and interactive dashboards.
 
-Here are some ideas to get you started:
+### Technical Skills
+- Power BI
+- Microsoft Excel
+- SQL
+- Python
+- DAX
+- Power Query
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+| Project | Description |
+|---------|-------------|
+| Budget vs Actual Dashboard | Financial performance analysis and variance reporting. |
+| Food Mart Sales Dashboard | Sales performance and profitability analysis. |
+| Sports Store Sales Dashboard | Retail sales analysis with interactive KPIs. |
+| Top 250 Movies Dashboard | IMDb movie ratings and trends analysis. |
+| Hospital Analysis Dashboard | Healthcare analytics and operational insights. |
+| Car Sales Analysis Dashboard | Automotive sales performance analysis. |
+| Student Performance Analysis | Machine Learning project for student performance prediction. |
+
+
+## Tools & Technologies
+Power BI • Excel • SQL • Python • DAX • Power Query • Git • GitHub
+
+## Currently Learning
+- Advanced DAX
+- SQL Optimization
+- Python for Data Analysis
+- Data Warehousing
+
+## Connect with Me
+- LinkedIn: **(https://www.linkedin.com/in/hatem-el-hadary/)**
+- GitHub: https://github.com/Hatem207
+
+ Thank you for visiting my profile!
