@@ -24,7 +24,7 @@ I am passionate about transforming raw data into meaningful insights through dat
 | Hospital Analysis Dashboard | Healthcare analytics and operational insights. |
 | Car Sales Analysis Dashboard | Automotive sales performance analysis. |
 | Student Performance Analysis | Machine Learning project for student performance prediction. |
-| Student Performance Analysis | Machine Learning project for student performance prediction. |
+| Udemy Courses Analyze | Analyze subscriber distribution across categories. |
 
 
 
