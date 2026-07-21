@@ -6,13 +6,13 @@ I am passionate about transforming raw data into meaningful insights through dat
 ### Technical Skills
 - Power BI
 - Microsoft Excel
-- SQL
-- Python
 - DAX
 - Power Query
 - Data Visualization
 - Dashboard Development
 - Business Intelligence
+- SQL
+- Python
 
 ## Featured Projects
 | Project | Description |
