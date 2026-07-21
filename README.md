@@ -38,7 +38,8 @@ Power BI • Excel • DAX • Power Query • SQL • Python • Git • GitHub
 - Data Warehousing
 
 ## Connect with Me
-- LinkedIn: **(https://www.linkedin.com/in/hatem-el-hadary/)**
-- GitHub: https://github.com/Hatem207
+- LinkedIn: **( https://www.linkedin.com/in/hatem-el-hadary/ )**
+- GitHub: **( https://github.com/Hatem207 )**
+- Gmail: **( hatemelhadry7@gmail.com )**
 
  Thank you for visiting my profile!
