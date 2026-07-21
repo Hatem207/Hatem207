@@ -25,7 +25,7 @@ I am passionate about transforming raw data into meaningful insights through dat
 | Car Sales Analysis Dashboard | Automotive sales performance analysis. |
 | Student Performance Analysis | Machine Learning project for student performance prediction. |
 | Udemy Courses Analyze | Analyze subscriber distribution across categories. |
-
+| Coffee Shop Sales Analysis | Sales varied noticeably across different days of the week. |
 
 
 ## Tools & Technologies
