@@ -24,10 +24,12 @@ I am passionate about transforming raw data into meaningful insights through dat
 | Hospital Analysis Dashboard | Healthcare analytics and operational insights. |
 | Car Sales Analysis Dashboard | Automotive sales performance analysis. |
 | Student Performance Analysis | Machine Learning project for student performance prediction. |
+| Student Performance Analysis | Machine Learning project for student performance prediction. |
+
 
 
 ## Tools & Technologies
-Power BI • Excel • SQL • Python • DAX • Power Query • Git • GitHub
+Power BI • Excel • DAX • Power Query • SQL • Python • Git • GitHub
 
 ## Currently Learning
 - Advanced DAX
