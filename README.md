@@ -25,8 +25,8 @@ I am passionate about transforming raw data into meaningful insights through dat
 | Car Sales Analysis Dashboard | Automotive sales performance analysis. |
 | Student Performance Analysis | Machine Learning project for student performance prediction. |
 | Udemy Courses Analyze | Analyze subscriber distribution across categories. |
-| Coffee Shop Sales Analysis | Sales varied noticeably across different days of the week. |
-
+| Coffee Shop Sales Analysis | Monitor sales performance, product profitability, customer purchasing patterns. |
+| Employee Salaries Analysis | Reporting solution to analyze employee salaries. | 
 
 ## Tools & Technologies
 Power BI • Excel • DAX • Power Query • SQL • Python • Git • GitHub
