@@ -13,6 +13,7 @@ I am passionate about transforming raw data into meaningful insights through dat
 - Business Intelligence
 - SQL
 - Python
+- Tableau
 
 ## Featured Projects
 | Project | Description |
@@ -29,7 +30,7 @@ I am passionate about transforming raw data into meaningful insights through dat
 | Employee Salaries Analysis | Reporting solution to analyze employee salaries. | 
 
 ## Tools & Technologies
-Power BI • Excel • DAX • Power Query • SQL • Python • Git • GitHub
+Power BI • Excel • DAX • Power Query • SQL • Python • Tableau • Git • GitHub
 
 ## Currently Learning
 - Advanced DAX
